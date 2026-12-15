@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ISL Real-Time Recognition</title>
+    <style>
+        body {
+            background: #0b1d3a;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+        }
+        .box {
+            margin-top: 20px;
+        }
+        img {
+            border-radius: 12px;
+            border: 3px solid #00c6ff;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🖐️ ISL Real-Time Recognition</h1>
+
+<div class="box">
+    <img src="{% url 'video_feed' %}" width="720">
+</div>
+
+<br>
+<a href="{% url 'userdash' %}" style="color:#00c6ff;">⬅ Back to Dashboard</a>
+
+</body>
+</html>
